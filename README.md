@@ -7,11 +7,11 @@
 <br/><br/>
 
 <p>
-  <a href="https://t.me/otaqe_pni"><img src="https://img.shields.io/badge/Telegram_Channel-%40otaqe__pni-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram Channel" /></a>
-  <a href="https://t.me/p_n_i_7"><img src="https://img.shields.io/badge/Direct_Contact-%40p__n__i__7-FF6B2B?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Direct Contact" /></a>
-  <a href="https://youtube.com/@p_n_i_7?si=SMHPfD01vgrCtFNW"><img src="https://img.shields.io/badge/YouTube-%40p__n__i__7-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
-  <a href="https://instagram.com/p_n_i_7?igshid=NjIwNzIyMDk2Mg=="><img src="https://img.shields.io/badge/Instagram-%40p__n__i__7-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-  <a href="https://tiktok.com/@p_n_i_7"><img src="https://img.shields.io/badge/TikTok-%40p__n__i__7-111827?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
+  <a href="https://t.me/otaqe_pni"><img src="https://img.shields.io/badge/Telegram-%40otaqe__pni-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram Channel" /></a>
+  <a href="https://t.me/p_n_i_7"><img src="https://img.shields.io/badge/DM-%40p__n__i__7-FF6B2B?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Direct Contact" /></a>
+  <a href="https://youtube.com/@p_n_i_7?si=SMHPfD01vgrCtFNW"><img src="https://img.shields.io/badge/YouTube-%40p__n__i__7-FF0000?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
+  <a href="https://instagram.com/p_n_i_7?igshid=NjIwNzIyMDk2Mg=="><img src="https://img.shields.io/badge/Instagram-%40p__n__i__7-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
+  <a href="https://tiktok.com/@p_n_i_7"><img src="https://img.shields.io/badge/TikTok-%40p__n__i__7-111827?style=flat-square&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
 </p>
 
 <p>
@@ -44,14 +44,14 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="middle">
       <a href="https://github.com/hiddenpni-maker/pni-vpn">
         <img src="https://raw.githubusercontent.com/hiddenpni-maker/pni-vpn/main/docs/assets/pnifox-desktop.png" alt="pnifox Windows &amp; Linux Desktop Spatial OS" width="440" />
       </a>
       <br/>
       <sub><strong>💻 نسخه دسکتاپ (Windows · Linux)</strong><br/>رابط Spatial OS · حالت WinTUN / Linux TUN · Firefox VPN</sub>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="middle">
       <a href="https://github.com/hiddenpni-maker/pni-vpn">
         <img src="https://raw.githubusercontent.com/hiddenpni-maker/pni-vpn/main/docs/assets/pnifox-android-showcase.png" alt="pnifox Android UI — Unblock, Speedtest &amp; IP Scanner" width="440" />
       </a>

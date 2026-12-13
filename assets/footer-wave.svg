@@ -16,10 +16,10 @@
   </defs>
   <g clip-path="url(#clipFoot)">
     <rect width="1200" height="110" fill="#080d1a"/>
-    <path d="M0 64 Q 300 22 600 58 T 1200 48 L 1200 110 L 0 110 Z" fill="url(#fwGrad2)"/>
-    <path d="M0 78 Q 300 44 600 72 T 1200 66" fill="none" stroke="url(#fwGrad1)" stroke-width="2.2"/>
-    <text x="600" y="42" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="800" fill="#f8fafc">Crafted with 🦊 by pni · Persian Network Intelligence &amp; Open-Source Apps</text>
-    <text x="600" y="68" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12.5" fill="#94a3b8">Telegram: @otaqe_pni  ·  Direct: @p_n_i_7  ·  All apps free &amp; open-source</text>
+    <path d="M0 78 Q 300 44 600 72 T 1200 66 L 1200 110 L 0 110 Z" fill="url(#fwGrad2)"/>
+    <path d="M0 84 Q 300 54 600 80 T 1200 74" fill="none" stroke="url(#fwGrad1)" stroke-width="2.2"/>
+    <text x="600" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="800" fill="#ffffff">Crafted with 🦊 by pni · Persian Network Intelligence &amp; Open-Source Apps</text>
+    <text x="600" y="64" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Telegram: @otaqe_pni  ·  Direct: @p_n_i_7  ·  Free &amp; Open-Source Forever</text>
   </g>
   <rect x="2" y="2" width="1196" height="106" rx="18" fill="none" stroke="#1e293b" stroke-width="1.4"/>
 </svg>

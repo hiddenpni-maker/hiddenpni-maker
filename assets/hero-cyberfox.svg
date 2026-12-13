@@ -76,8 +76,8 @@
     </g>
 
     <!-- Tagline -->
-    <text x="56" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" fill="#cbd5e1">Anti-Censorship Engines · Watch-Party Sync · Focus &amp; Offline Suites</text>
-    <text x="56" y="205" font-family="ui-monospace, Consolas, monospace" font-size="13.5" fill="#64748b">Kotlin · Go 1.26 · Flutter / Dart · React Native · TypeScript · Android · Windows · Linux · Web</text>
+    <text x="56" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="600" fill="#e2e8f0">Anti-Censorship Engines · Watch-Party Sync · Focus &amp; Offline Suites</text>
+    <text x="56" y="207" font-family="ui-monospace, Consolas, monospace" font-size="14.5" fill="#94a3b8">Kotlin · Go 1.26 · Flutter · React Native · TS · Android · Win · Linux · Web</text>
 
     <!-- 4 Pillar Chips -->
     <g transform="translate(54, 228)">
