@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://t.me/otaqe_pni">
-  <img src="assets/hero-cyberfox.svg" alt="pni (@hiddenpni-maker) — Persian Network Intelligence &amp; Cross-Platform Apps" width="100%" />
+  <img src="assets/hero-cyberfox.svg?v=2" alt="pni (@hiddenpni-maker) — Persian Network Intelligence &amp; Cross-Platform Apps" width="100%" />
 </a>
 
 <br/><br/>
@@ -22,7 +22,7 @@
   <a href="#donate"><strong>💛 حمایت مالی</strong></a>
 </p>
 
-<img src="assets/stats-hud.svg" alt="GitHub Ecosystem Telemetry HUD" width="100%" />
+<img src="assets/stats-hud.svg?v=2" alt="GitHub Ecosystem Telemetry HUD" width="100%" />
 
 </div>
 
@@ -170,7 +170,7 @@
 ## 🏗️ معماری و ارتباط پروژه‌ها | Ecosystem Architecture
 
 <div align="center">
-  <img src="assets/ecosystem-map.svg" alt="hiddenpni-maker Multi-Repository Architecture" width="100%" />
+  <img src="assets/ecosystem-map.svg?v=3" alt="hiddenpni-maker Multi-Repository Architecture" width="100%" />
 </div>
 
 <br/>
@@ -208,6 +208,6 @@
 
 <div align="center">
   <a href="https://t.me/otaqe_pni">
-    <img src="assets/footer-wave.svg" alt="Crafted with Fox by pni (@otaqe_pni)" width="100%" />
+    <img src="assets/footer-wave.svg?v=2" alt="Crafted with Fox by pni (@otaqe_pni)" width="100%" />
   </a>
 </div>

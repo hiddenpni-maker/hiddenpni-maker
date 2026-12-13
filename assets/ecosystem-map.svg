@@ -18,10 +18,10 @@
     <text x="184" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#67e8f9">PRIVACY &amp; NETWORKING</text>
     <rect x="16" y="42" width="156" height="48" rx="10" fill="#13233d" stroke="#ff6b2b" stroke-width="1.2"/>
     <text x="94" y="63" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">pnifox Client</text>
-    <text x="94" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#fdba74">Kotlin · And/Win/Lin</text>
+    <text x="94" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#fdba74">Kotlin · Compose</text>
     <rect x="196" y="42" width="156" height="48" rx="10" fill="#0f2536" stroke="#22d3ee" stroke-width="1.2"/>
     <text x="274" y="63" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">pnifox-core</text>
-    <text x="274" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#67e8f9">Pure Go · MASQUE/TUN</text>
+    <text x="274" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#67e8f9">Go · MASQUE/TUN</text>
     <line x1="172" y1="66" x2="196" y2="66" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 2"/>
     <rect x="16" y="106" width="336" height="38" rx="9" fill="#0f172a" stroke="#1e293b"/>
     <text x="184" y="129" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#e2e8f0">Xray · sing-box · Opera/Psiphon · SlipNet DNS</text>
@@ -36,10 +36,10 @@
     <text x="184" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#fdba74">REALTIME MEDIA SYNC</text>
     <rect x="16" y="42" width="156" height="48" rx="10" fill="#291510" stroke="#ff6b2b" stroke-width="1.2"/>
     <text x="94" y="63" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">bebineem-app</text>
-    <text x="94" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#fdba74">Flutter · Web/Win/And</text>
+    <text x="94" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#fdba74">Flutter · Web/App</text>
     <rect x="196" y="42" width="156" height="48" rx="10" fill="#2a111a" stroke="#f43f5e" stroke-width="1.2"/>
     <text x="274" y="63" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">bebineem API</text>
-    <text x="274" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#fda4af">Node.js · Socket.IO</text>
+    <text x="274" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#fda4af">Node · Socket.IO</text>
     <line x1="172" y1="66" x2="196" y2="66" stroke="#fb7185" stroke-width="2" stroke-dasharray="3 2"/>
     <rect x="16" y="106" width="336" height="38" rx="9" fill="#0f172a" stroke="#1e293b"/>
     <text x="184" y="129" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#e2e8f0">Cinema Player · Voice Notes · SRT Fix · WebRTC</text>
@@ -54,10 +54,10 @@
     <text x="184" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#ddd6fe">OFFLINE &amp; WEB SUITES</text>
     <rect x="16" y="42" width="156" height="48" rx="10" fill="#1c1433" stroke="#8b5cf6" stroke-width="1.2"/>
     <text x="94" y="63" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">fox-planner</text>
-    <text x="94" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#ddd6fe">Expo / RN · Web &amp; APK</text>
+    <text x="94" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#ddd6fe">Expo · Web &amp; APK</text>
     <rect x="196" y="42" width="156" height="48" rx="10" fill="#0c261f" stroke="#10b981" stroke-width="1.2"/>
     <text x="274" y="63" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">gorsneh</text>
-    <text x="274" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6ee7b7">React + Vite · 136 Dishes</text>
+    <text x="274" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6ee7b7">React · 136 Dishes</text>
     <rect x="16" y="106" width="336" height="38" rx="9" fill="#0f172a" stroke="#1e293b"/>
     <text x="184" y="129" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#e2e8f0">Jalali · Pni AI · Breathing · Nutrition · Pages</text>
   </g>
