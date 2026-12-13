@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 216" width="1200" height="216" role="img" aria-label="Technology Stack Bento Grid">
+  <defs>
+    <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e1a"/><stop offset="100%" stop-color="#11192d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pillar 1: Mobile & Desktop -->
+  <g transform="translate(4, 4)">
+    <rect width="286" height="208" rx="18" fill="url(#tsBg)" stroke="#7c3aed" stroke-width="1.3" stroke-opacity="0.7"/>
+    <text x="20" y="34" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#ddd6fe">MOBILE &amp; DESKTOP UI</text>
+    <line x1="20" y1="46" x2="266" y2="46" stroke="#2e1065" stroke-width="1.5"/>
+    <g font-family="ui-monospace, monospace" font-size="12" font-weight="700">
+      <rect x="20" y="60" width="116" height="32" rx="8" fill="#1e1b4b" stroke="#8b5cf6"/><text x="78" y="80" text-anchor="middle" fill="#e0e7ff">Kotlin + M3</text>
+      <rect x="146" y="60" width="120" height="32" rx="8" fill="#1e1b4b" stroke="#8b5cf6"/><text x="206" y="80" text-anchor="middle" fill="#e0e7ff">Compose KMP</text>
+      <rect x="20" y="104" width="116" height="32" rx="8" fill="#0f2942" stroke="#38bdf8"/><text x="78" y="124" text-anchor="middle" fill="#bae6fd">Flutter / Dart</text>
+      <rect x="146" y="104" width="120" height="32" rx="8" fill="#172554" stroke="#60a5fa"/><text x="206" y="124" text-anchor="middle" fill="#bfdbfe">Expo / RN</text>
+      <rect x="20" y="148" width="246" height="34" rx="8" fill="#0f172a" stroke="#334155"/><text x="143" y="169" text-anchor="middle" fill="#94a3b8">Android · WinTUN · Linux (.deb)</text>
+    </g>
+  </g>
+
+  <!-- Pillar 2: Systems & Networking -->
+  <g transform="translate(306, 4)">
+    <rect width="286" height="208" rx="18" fill="url(#tsBg)" stroke="#0891b2" stroke-width="1.3" stroke-opacity="0.7"/>
+    <text x="20" y="34" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#67e8f9">CORES &amp; NETWORKING</text>
+    <line x1="20" y1="46" x2="266" y2="46" stroke="#083344" stroke-width="1.5"/>
+    <g font-family="ui-monospace, monospace" font-size="12" font-weight="700">
+      <rect x="20" y="60" width="116" height="32" rx="8" fill="#083344" stroke="#22d3ee"/><text x="78" y="80" text-anchor="middle" fill="#a5f3fc">Go 1.26 Core</text>
+      <rect x="146" y="60" width="120" height="32" rx="8" fill="#083344" stroke="#22d3ee"/><text x="206" y="80" text-anchor="middle" fill="#a5f3fc">MASQUE H3/H2</text>
+      <rect x="20" y="104" width="116" height="32" rx="8" fill="#0f172a" stroke="#0284c7"/><text x="78" y="124" text-anchor="middle" fill="#7dd3fc">sing-box / Xray</text>
+      <rect x="146" y="104" width="120" height="32" rx="8" fill="#0f172a" stroke="#0284c7"/><text x="206" y="124" text-anchor="middle" fill="#7dd3fc">Psiphon / Tor</text>
+      <rect x="20" y="148" width="246" height="34" rx="8" fill="#0f172a" stroke="#334155"/><text x="143" y="169" text-anchor="middle" fill="#94a3b8">DoH · DoT · STUN · gVisor TUN</text>
+    </g>
+  </g>
+
+  <!-- Pillar 3: Web & Backend -->
+  <g transform="translate(608, 4)">
+    <rect width="286" height="208" rx="18" fill="url(#tsBg)" stroke="#ea580c" stroke-width="1.3" stroke-opacity="0.7"/>
+    <text x="20" y="34" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#fdba74">WEB &amp; REALTIME SYNC</text>
+    <line x1="20" y1="46" x2="266" y2="46" stroke="#431407" stroke-width="1.5"/>
+    <g font-family="ui-monospace, monospace" font-size="12" font-weight="700">
+      <rect x="20" y="60" width="116" height="32" rx="8" fill="#2a160c" stroke="#ff6b2b"/><text x="78" y="80" text-anchor="middle" fill="#fed7aa">TypeScript</text>
+      <rect x="146" y="60" width="120" height="32" rx="8" fill="#2a160c" stroke="#ff6b2b"/><text x="206" y="80" text-anchor="middle" fill="#fed7aa">React 18 + Vite</text>
+      <rect x="20" y="104" width="116" height="32" rx="8" fill="#2f1219" stroke="#f43f5e"/><text x="78" y="124" text-anchor="middle" fill="#fecdd3">Node / Express</text>
+      <rect x="146" y="104" width="120" height="32" rx="8" fill="#2f1219" stroke="#f43f5e"/><text x="206" y="124" text-anchor="middle" fill="#fecdd3">Socket.IO</text>
+      <rect x="20" y="148" width="246" height="34" rx="8" fill="#0f172a" stroke="#334155"/><text x="143" y="169" text-anchor="middle" fill="#94a3b8">Tailwind · WebRTC · media_kit</text>
+    </g>
+  </g>
+
+  <!-- Pillar 4: Automation & Shipping -->
+  <g transform="translate(910, 4)">
+    <rect width="286" height="208" rx="18" fill="url(#tsBg)" stroke="#10b981" stroke-width="1.3" stroke-opacity="0.7"/>
+    <text x="20" y="34" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#6ee7b7">CI/CD &amp; SHIPPING</text>
+    <line x1="20" y1="46" x2="266" y2="46" stroke="#064e3b" stroke-width="1.5"/>
+    <g font-family="ui-monospace, monospace" font-size="12" font-weight="700">
+      <rect x="20" y="60" width="116" height="32" rx="8" fill="#052e16" stroke="#10b981"/><text x="78" y="80" text-anchor="middle" fill="#a7f3d0">GitHub Actions</text>
+      <rect x="146" y="60" width="120" height="32" rx="8" fill="#052e16" stroke="#10b981"/><text x="206" y="80" text-anchor="middle" fill="#a7f3d0">GitHub Pages</text>
+      <rect x="20" y="104" width="116" height="32" rx="8" fill="#0f172a" stroke="#34d399"/><text x="78" y="124" text-anchor="middle" fill="#6ee7b7">Multi-ABI APK</text>
+      <rect x="146" y="104" width="120" height="32" rx="8" fill="#0f172a" stroke="#34d399"/><text x="206" y="124" text-anchor="middle" fill="#6ee7b7">SHA-256 OTA</text>
+      <rect x="20" y="148" width="246" height="34" rx="8" fill="#0f172a" stroke="#334155"/><text x="143" y="169" text-anchor="middle" fill="#94a3b8">Cloudflare Workers · Railway</text>
+    </g>
+  </g>
+</svg>

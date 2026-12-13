@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 124" width="560" height="124" role="img" aria-label="Bebineem Server project card">
+  <defs>
+    <linearGradient id="bg_bebineemsrv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/><stop offset="100%" stop-color="#131c31"/>
+    </linearGradient>
+    <radialGradient id="gl_bebineemsrv" cx="88%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.24"/><stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="556" height="120" rx="18" fill="url(#bg_bebineemsrv)" stroke="#f43f5e" stroke-width="1.6" stroke-opacity="0.78"/>
+  <rect x="2" y="2" width="556" height="120" rx="18" fill="url(#gl_bebineemsrv)"/>
+  <g transform="translate(20, 22)">
+    <rect width="60" height="60" rx="16" fill="#0f172a" stroke="#f43f5e" stroke-width="1.4"/>
+    <rect x="17" y="18" width="26" height="10" rx="3" fill="none" stroke="#fb7185" stroke-width="1.8"/><rect x="17" y="32" width="26" height="10" rx="3" fill="none" stroke="#fda4af" stroke-width="1.8"/><circle cx="23" cy="23" r="1.8" fill="#fb7185"/><circle cx="23" cy="37" r="1.8" fill="#fda4af"/>
+  </g>
+  <text x="96" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Bebineem Server</text>
+  <g transform="translate(432, 24)">
+    <rect width="106" height="26" rx="13" fill="#f43f5e" fill-opacity="0.16" stroke="#f43f5e" stroke-width="1.1"/>
+    <text x="53" y="17.5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#fda4af">Node · TS</text>
+  </g>
+  <text x="96" y="74" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#cbd5e1">Socket.IO Room Sync &amp; Voice Relay Backend</text>
+  <text x="22" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#fda4af">Express · Socket.IO · Live Polls · Room Recovery · Watch-Party Relay</text>
+</svg>

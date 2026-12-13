@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="pni Footer Wave">
+  <defs>
+    <linearGradient id="fwGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6b2b" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="fwGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#ff6b2b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="clipFoot">
+      <rect x="2" y="2" width="1196" height="106" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clipFoot)">
+    <rect width="1200" height="110" fill="#080d1a"/>
+    <path d="M0 64 Q 300 22 600 58 T 1200 48 L 1200 110 L 0 110 Z" fill="url(#fwGrad2)"/>
+    <path d="M0 78 Q 300 44 600 72 T 1200 66" fill="none" stroke="url(#fwGrad1)" stroke-width="2.2"/>
+    <text x="600" y="42" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="800" fill="#f8fafc">Crafted with 🦊 by pni · Persian Network Intelligence &amp; Open-Source Apps</text>
+    <text x="600" y="68" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12.5" fill="#94a3b8">Telegram: @otaqe_pni  ·  Direct: @p_n_i_7  ·  All apps free &amp; open-source</text>
+  </g>
+  <rect x="2" y="2" width="1196" height="106" rx="18" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+</svg>

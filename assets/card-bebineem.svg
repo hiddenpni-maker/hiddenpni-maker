@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 124" width="560" height="124" role="img" aria-label="Bebineem project card">
+  <defs>
+    <linearGradient id="bg_bebineem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/><stop offset="100%" stop-color="#131c31"/>
+    </linearGradient>
+    <radialGradient id="gl_bebineem" cx="88%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#ff6b2b" stop-opacity="0.24"/><stop offset="100%" stop-color="#ff6b2b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="556" height="120" rx="18" fill="url(#bg_bebineem)" stroke="#ff6b2b" stroke-width="1.6" stroke-opacity="0.78"/>
+  <rect x="2" y="2" width="556" height="120" rx="18" fill="url(#gl_bebineem)"/>
+  <g transform="translate(20, 22)">
+    <rect width="60" height="60" rx="16" fill="#0f172a" stroke="#ff6b2b" stroke-width="1.4"/>
+    <polygon points="24,18 44,30 24,42" fill="#ff6b2b"/><circle cx="30" cy="30" r="22" fill="none" stroke="#fdba74" stroke-width="1.3" stroke-dasharray="4 4"/>
+  </g>
+  <text x="96" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Bebineem</text>
+  <g transform="translate(432, 24)">
+    <rect width="106" height="26" rx="13" fill="#ff6b2b" fill-opacity="0.16" stroke="#ff6b2b" stroke-width="1.1"/>
+    <text x="53" y="17.5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#fdba74">Web · v2.9.4</text>
+  </g>
+  <text x="96" y="74" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#cbd5e1">Watch-Party Sync · Web, Android &amp; Windows</text>
+  <text x="22" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#fdba74">Cinema Player · Unlimited Voice · Persian SRT Autofix · Screen Share</text>
+</svg>
