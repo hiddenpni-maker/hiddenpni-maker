@@ -22,7 +22,7 @@
   <a href="#donate"><strong>💛 حمایت مالی</strong></a>
 </p>
 
-<img src="assets/stats-hud.svg?v=2" alt="GitHub Ecosystem Telemetry HUD" width="100%" />
+<img src="assets/stats-hud.svg?v=3" alt="GitHub Ecosystem Telemetry HUD" width="100%" />
 
 </div>
 
@@ -36,8 +36,8 @@
 
 <div align="center">
 
-<a href="https://github.com/hiddenpni-maker/pni-vpn">
-  <img src="assets/spotlight-pnifox.svg" alt="pnifox — Native Android, Windows &amp; Linux Anti-Censorship VPN" width="100%" />
+<a href="https://github.com/hiddenpni-maker/pnifox">
+  <img src="assets/spotlight-pnifox.svg?v=2" alt="pnifox — Native Android, Windows &amp; Linux Anti-Censorship VPN" width="100%" />
 </a>
 
 <br/><br/>
@@ -45,15 +45,15 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/hiddenpni-maker/pni-vpn">
-        <img src="https://raw.githubusercontent.com/hiddenpni-maker/pni-vpn/main/docs/assets/pnifox-desktop.png" alt="pnifox Windows &amp; Linux Desktop Spatial OS" width="440" />
+      <a href="https://github.com/hiddenpni-maker/pnifox">
+        <img src="https://raw.githubusercontent.com/hiddenpni-maker/pnifox/main/docs/assets/pnifox-desktop.png" alt="pnifox Windows &amp; Linux Desktop Spatial OS" width="440" />
       </a>
       <br/>
       <sub><strong>💻 نسخه دسکتاپ (Windows · Linux)</strong><br/>رابط Spatial OS · حالت WinTUN / Linux TUN · Firefox VPN</sub>
     </td>
     <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/hiddenpni-maker/pni-vpn">
-        <img src="https://raw.githubusercontent.com/hiddenpni-maker/pni-vpn/main/docs/assets/pnifox-android-showcase.png" alt="pnifox Android UI — Unblock, Speedtest &amp; IP Scanner" width="440" />
+      <a href="https://github.com/hiddenpni-maker/pnifox">
+        <img src="https://raw.githubusercontent.com/hiddenpni-maker/pnifox/main/docs/assets/pnifox-android-showcase.png" alt="pnifox Android UI — Unblock, Speedtest &amp; IP Scanner" width="440" />
       </a>
       <br/>
       <sub><strong>📱 نسخه اندروید (Jetpack Compose M3)</strong><br/>کارت‌های هدف‌محور · تست سرعت Ookla/Cloudflare · اسکنر چندمعیاره IP</sub>
@@ -66,10 +66,10 @@
 </p>
 
 <p>
-  <a href="https://github.com/hiddenpni-maker/pni-vpn"><img src="https://img.shields.io/badge/GitHub-pni--vpn-0F172A?style=for-the-badge&amp;logo=github" alt="pnifox Repo" /></a>
-  <a href="https://hiddenpni-maker.github.io/pni-vpn/"><img src="https://img.shields.io/badge/🌐_Website-pnifox_Academy-0891B2?style=for-the-badge" alt="pnifox Website" /></a>
-  <a href="https://github.com/hiddenpni-maker/pni-vpn/releases/latest"><img src="https://img.shields.io/badge/⬇️_Downloads-APK_·_EXE_·_DEB-10B981?style=for-the-badge" alt="pnifox Releases" /></a>
-  <a href="https://github.com/hiddenpni-maker/pni-vpn/stargazers"><img src="https://img.shields.io/github/stars/hiddenpni-maker/pni-vpn?style=for-the-badge&amp;color=eab308" alt="pnifox Stars" /></a>
+  <a href="https://github.com/hiddenpni-maker/pnifox"><img src="https://img.shields.io/badge/GitHub-pnifox-0F172A?style=for-the-badge&amp;logo=github" alt="pnifox Repo" /></a>
+  <a href="https://hiddenpni-maker.github.io/pnifox/"><img src="https://img.shields.io/badge/🌐_Website-pnifox_Academy-0891B2?style=for-the-badge" alt="pnifox Website" /></a>
+  <a href="https://github.com/hiddenpni-maker/pnifox/releases/latest"><img src="https://img.shields.io/badge/⬇️_Downloads-APK_·_EXE_·_DEB-10B981?style=for-the-badge" alt="pnifox Releases" /></a>
+  <a href="https://github.com/hiddenpni-maker/pnifox/stargazers"><img src="https://img.shields.io/github/stars/hiddenpni-maker/pnifox?style=for-the-badge&amp;color=eab308" alt="pnifox Stars" /></a>
 </p>
 
 </div>
